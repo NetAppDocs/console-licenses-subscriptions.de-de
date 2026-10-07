@@ -53,6 +53,8 @@ sidebar:
         url: "/task-manage-billing-preferences.html"
   - title: Wissen und Unterstützung
     entries:
+    - title: FAQ
+      url: "/faq-licenses-subscriptions.html"
     - title: Für Support registrieren
       url: "/task-support-registration.html"
     - title: Hilfe erhalten
