@@ -78,16 +78,29 @@ Von dort aus können Sie:
 
 In AWS können Cloud Volumes ONTAP-Kapazität und NetApp Datendienste über verschiedene AWS Marketplace-Abonnements abgerechnet werden. Einzelheiten zu Änderungen und Empfehlungen des AWS Enterprise Discount Program (EDP) sind im link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Cloud Volumes ONTAP Versionshinweise"] zu finden.
 
-Wenn sowohl ein eigenständiges Cloud Volumes ONTAP Abonnement als auch das NetApp Intelligent Services (NIS) Abonnement für Ihr AWS-Konto verfügbar sind, kann in den *Abrechnungseinstellungen* ausgewählt werden, welches Abonnement für die Kapazitätsabrechnung von Cloud Volumes ONTAP verwendet wird.
+Bei einem Abonnement über den AWS marketplace können Sie aus vier Angeboten wählen:
+
+[cols="1,3"]
+|===
+| Angebot | Beschreibung 
 
 
-NOTE: Das Abrechnungsverhalten hängt davon ab, ob bereits Cloud Volumes ONTAP-Systeme betrieben werden und diese über NIS abgerechnet werden, oder ob neue Systeme nach dem Hinzufügen des eigenständigen Cloud Volumes ONTAP Abonnements bereitgestellt werden. Für bestehende Systeme ändert sich die Abrechnung durch das Hinzufügen des eigenständigen Abonnements nicht, es sei denn, *Abrechnungseinstellungen* werden aktualisiert. Für neue Bereitstellungen, die nach Verfügbarkeit des eigenständigen Abonnements erstellt werden, wird das eigenständige Abonnement standardmäßig für die Kapazitätsabrechnung von Cloud Volumes ONTAP (Essentials/Freemium) verwendet, sofern dies nicht in den *Abrechnungseinstellungen* überschrieben wird.
-
-* Standalone Cloud Volumes ONTAP Abonnement (empfohlen): Cloud Volumes ONTAP Kapazität (Essentials/Freemium)
-* NetApp Intelligent Services (NIS)-Abonnement: NetApp Datenservices (und Cloud Volumes ONTAP Professional)
+| *Nur Cloud Volumes ONTAP (Jahresvertrag)* | Eigenständiges Cloud Volumes ONTAP Angebot mit jährlicher Abrechnung. Empfohlen für neue Cloud Volumes ONTAP Bereitstellungen. 
 
 
-Das eigenständige Cloud Volumes ONTAP Abonnement unterstützt nur die kapazitätsbasierten Essentials und Freemium Pakete. Das Professional Paket wird nicht unterstützt und wird weiterhin über NIS abgerechnet. Wenn nur das eigenständige Abonnement zugeordnet ist, kann Cloud Volumes ONTAP mit Essentials bereitgestellt werden, aber für die Konfiguration von Backup und Recovery ist ein anderes Abonnement erforderlich.
+| *Nur Cloud Volumes ONTAP (PAYGO)* | Eigenständiges Cloud Volumes ONTAP Angebot mit flexibler, nutzungsbasierter Abrechnung. Empfohlen für neue Cloud Volumes ONTAP Implementierungen. 
+
+
+| *NetApp Intelligent Services (Jahresvertrag)* | NetApp Datenservices mit jährlicher Abrechnung. Unterstützung von Cloud Volumes ONTAP nur für bestehende Verträge. 
+
+
+| *NetApp Intelligent Services (PAYGO)* | NetApp Datenservices mit flexibler, nutzungsbasierter Abrechnung. Unterstützt Cloud Volumes ONTAP nur für bestehende Verträge. 
+|===
+Falls Ihrem AWS-Konto mehrere dieser Abonnements zugeordnet sind, erfolgt die Auswahl des für die Kapazitätsabrechnung von Cloud Volumes ONTAP verwendeten Abonnements unter *Billing preferences*.
+
+Das Abrechnungsverhalten hängt davon ab, ob Sie bereits Cloud Volumes ONTAP Systeme ausführen und diese über ein Abonnement für NetApp Intelligent Services abrechnen oder ob Sie nach dem Hinzufügen eines Abonnements nur für Cloud Volumes ONTAP neue Systeme einsetzen. Bei vorhandenen Systemen ändert das Hinzufügen eines Abonnements nur für Cloud Volumes ONTAP die Abrechnung nicht, sofern Sie *Billing preferences* nicht aktualisieren. Bei neuen Implementierungen wird standardmäßig ein Abonnement nur für Cloud Volumes ONTAP für die Cloud Volumes ONTAP Kapazitätsabrechnung (Essentials/Freemium) verwendet, sofern Sie dies nicht in *Billing preferences* überschreiben.
+
+Die Angebote nur für Cloud Volumes ONTAP unterstützen nur kapazitätsbasierte Essentials und Freemium Pakete. Das Professional Paket wird von keinem der Angebote nur für Cloud Volumes ONTAP unterstützt und weiterhin über ein NetApp Intelligent Services Abonnement abgerechnet. Wenn Ihnen nur ein Abonnement nur für Cloud Volumes ONTAP zugeordnet ist, können Sie Cloud Volumes ONTAP mit Essentials einsetzen, für die Konfiguration von Backup and Recovery ist jedoch ein NetApp Intelligent Services Abonnement erforderlich.
 
 
 

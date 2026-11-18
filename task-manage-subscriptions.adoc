@@ -33,15 +33,22 @@ NOTE: Auf der Seite *Marketplace-Abonnements* sind alle Lizenzen aufgelistet.  L
 Sie können ein Marktplatz-Abonnement direkt über die Konsole abonnieren.
 
 
-NOTE: Für AWS kann es sein, dass Ihr Konto mehr als ein NetApp Marketplace-Abonnement zur Verfügung hat. Wenn nur das eigenständige Cloud Volumes ONTAP Abonnement verknüpft wird, ist die Bereitstellung von Cloud Volumes ONTAP mit Essentials möglich, aber für die Konfiguration von Backup und Recovery ist ein anderes Abonnement erforderlich. Zur Auswahl des Abonnements, das für die Kapazitätsabrechnung von Cloud Volumes ONTAP verwendet wird (einschließlich der Änderung der Abrechnung für bestehende Systeme), befindet sich die Option unter *Administration > Licenses and subscriptions > Billing preferences*.
+NOTE: Für AWS sind in Ihrem Konto möglicherweise mehr als ein NetApp Marketplace-Abonnement aus vier Angebotsarten verfügbar: Cloud Volumes ONTAP only (annual contract), Cloud Volumes ONTAP only (PAYGO), NetApp Intelligent Services (annual contract) und NetApp Intelligent Services (PAYGO). Wenn Sie das Abonnement Cloud Volumes ONTAP only verknüpfen, können Sie Cloud Volumes ONTAP mit Essentials einsetzen, für die Konfiguration von Backup and Recovery ist jedoch ein anderes Abonnement erforderlich. Die Auswahl des Abonnements, das für die Kapazitätsabrechnung von Cloud Volumes ONTAP verwendet wird, einschließlich der Änderung der Abrechnung für bestehende Systeme, erfolgt unter *Administration > Licenses and subscriptions > Billing preferences*.
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
-. Wählen Sie über der Tabelle *Abonnements* die Option *Abonnement hinzufügen* aus.
-. Wählen Sie im Dialogfeld „Abonnement hinzufügen“ einen Cloud-Anbieter aus.
+. *Marketplace subscriptions* auswählen.
+. Oberhalb der Tabelle *Abonnements* steht die Option *Abonnement hinzufügen* zur Verfügung.
+. Im Dialogfeld *Abonnement hinzufügen* erfolgt die Auswahl eines Cloud-Providers.
 +
-.. Wenn Sie sich für ein AWS-Abonnement entscheiden, wählen Sie, ob Sie einen Jahresvertrag oder ein PAYGO-Abonnement wünschen.
+.. Bei der Auswahl eines AWS-Abonnements ist das gewünschte Angebot zu wählen:
++
+*** Cloud Volumes ONTAP nur (Jahresvertrag)
+*** Cloud Volumes ONTAP nur (PAYGO)
+*** NetApp Intelligent Services (Jahresvertrag)
+*** NetApp Intelligent Services (PAYGO)
+
+
 
 
 . Wählen Sie *Abonnement hinzufügen*, um zum Marktplatz des Anbieters zu navigieren und die angegebenen Schritte abzuschließen.
@@ -59,7 +66,7 @@ Für Google Cloud können Sie auch Marktplatzabonnements identifizieren, die mit
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 +
 Sie sehen nur Abonnements, die mit der Organisation verknüpft sind, die Sie gerade anzeigen.
 
@@ -103,7 +110,7 @@ Sie können ein Abonnement umbenennen, um besser zu identifizieren, wie es von I
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 . Wählen Sie das Aktionsmenü in der Zeile aus, die dem Abonnement entspricht, das Sie verwalten möchten, und wählen Sie *Umbenennen*.
 
 
@@ -120,7 +127,7 @@ Die Option „Konfigurieren“ ist ausgegraut, wenn Sie ein Abonnement gekündig
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 . Wählen Sie das Aktionsmenü in der Zeile aus, die dem Abonnement entspricht, das Sie konfigurieren möchten, und wählen Sie *Konfigurieren*.
 . Wählen Sie im Dialogfeld „Konfigurieren“ die Anmeldeinformationen aus, die mit dem Abonnement konfiguriert werden sollen.  Sie können nur aus Anmeldeinformationen auswählen, die mit dem aktuell ausgewählten Agenten verknüpft sind.  Wenn Sie die Anmeldeinformationen, die Sie verwenden möchten, nicht sehen, versuchen Sie, zu einer anderen Agentenansicht zu wechseln.
 
@@ -141,7 +148,7 @@ NOTE: Die Konsole unterstützt Identity and Access Management (IAM) im Standardm
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 . Öffnen Sie in der Zeile des Abonnements, das Sie verknüpfen möchten, das Aktionsmenü und wählen Sie dann *Verknüpfen*.
 . Im Dialogfeld *Abonnement zuordnen* wählen Sie die Konsolenorganisationen aus, die Sie dem Abonnement zuordnen möchten.
 . Wählen Sie *Zuordnen* aus.
@@ -152,14 +159,14 @@ NOTE: Die Konsole unterstützt Identity and Access Management (IAM) im Standardm
 [[view-credentials-associated-with-a-subscription]]
 == Anzeigen der mit einem Abonnement verknüpften Anmeldeinformationen
 
-Sie können die Anmeldeinformationen für ein bestimmtes Abonnement auf der Seite *Marketplace-Abonnements* anzeigen.  So können Sie überprüfen, wie das Abonnement abgerechnet wird.  Da die Anmeldeinformationen an den von Ihnen verwendeten Agenten gebunden sind, müssen Sie den Agenten auswählen, der dem Abonnement zugeordnet ist, das Sie anzeigen möchten.
+Die Zugangsdaten für ein bestimmtes Abonnement sind auf der Seite *Marketplace subscriptions* einsehbar. Damit lässt sich prüfen, wie das Abonnement abgerechnet wird. Da Zugangsdaten an den verwendeten Agenten gebunden sind, ist die Auswahl des Agenten erforderlich, der dem Abonnement zugeordnet ist, das angezeigt werden soll.
 
 
 NOTE: Verwenden Sie das Dropdown-Menü „Agent“ in der oberen Navigationsleiste, um bei Bedarf den Agenten zu wechseln.
 
 .Schritte
 . Wählen Sie im Menü der NetApp Console *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 . Wählen Sie in der Zeile mit dem Abonnement, dessen Zugangsdaten Sie anzeigen möchten, die Option *Anzeigen*. Falls einem Abonnement mehrere Zugangsdaten zugeordnet sind, werden möglicherweise keine angezeigt und Sie werden aufgefordert, einen anderen Agenten auszuwählen.
 
 
@@ -179,7 +186,7 @@ Wenn das Abonnement noch konfiguriert ist, ist die Option *Entfernen* nicht verf
 
 .Schritte
 . Im Menü der NetApp Console wählen Sie *Administration > Licenses and subscriptions*.
-. Wählen Sie *Marketplace-Abonnements* aus.
+. *Marketplace subscriptions* auswählen.
 . Öffnen Sie in der Zeile des Abonnements, das Sie entfernen möchten, das Aktionsmenü und wählen Sie *Entfernen*.
 . Im Dialogfeld *Abonnement entfernen* wählen Sie *Entfernen*, um zu bestätigen, dass Sie das Abonnement entfernen möchten.
 

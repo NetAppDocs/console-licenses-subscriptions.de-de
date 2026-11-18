@@ -42,7 +42,7 @@ Sie können auswählen, wie die Konsole die Nutzungsgebühren auf die verschiede
 . Unter *Marketplace subscriptions* wählen Sie das Abonnement für jeden Cloud-Anbieter (AWS, Azure und Google Cloud) aus.
 . Wenn Sie mehrere Abonnements unter einem einzigen Cloud-Anbieter verwenden, aktivieren Sie die *Benutzerdefinierte CVO-Konfiguration*.
 . Optional können Sie *Rechnungskontakte* und *Benachrichtigungskontakte* aktualisieren.
-. Optional können Sie ein *Kostenstellen-Tag* eingeben, um die Abrechnung mit internen Buchhaltungscodes zu verknüpfen.
+. Optional können Sie ein *Kostenstellen-Tag* eingeben, um die Abrechnung internen Buchhaltungscodes zuzuordnen.
 . Wählen Sie *Änderungen speichern*.
 . Wenn Sie dazu aufgefordert werden, lesen Sie den Bestätigungsdialog und wählen Sie dann *Bestätigen*.
 
